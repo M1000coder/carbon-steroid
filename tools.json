@@ -1,0 +1,210 @@
+[
+ {
+  "name": "Car trip CO2",
+  "unit": "kg CO2",
+  "fields": [
+   {
+    "label": "Distance (km)",
+    "default": 420.0
+   },
+   {
+    "label": "Fuel use (L/100km)",
+    "default": 6.5
+   },
+   {
+    "label": "Factor (kg CO2/L)",
+    "default": 2.31
+   }
+  ],
+  "expr": "a*b/100*c"
+ },
+ {
+  "name": "Flight CO2 per passenger",
+  "unit": "kg CO2",
+  "fields": [
+   {
+    "label": "Distance (km)",
+    "default": 1800.0
+   },
+   {
+    "label": "Factor (kg CO2/km)",
+    "default": 0.15
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Home electricity CO2",
+  "unit": "kg CO2/year",
+  "fields": [
+   {
+    "label": "Electricity (kWh/year)",
+    "default": 4200.0
+   },
+   {
+    "label": "Grid factor (kg/kWh)",
+    "default": 0.25
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Heating gas CO2",
+  "unit": "kg CO2/year",
+  "fields": [
+   {
+    "label": "Gas (m\u00b3/year)",
+    "default": 900.0
+   },
+   {
+    "label": "Factor (kg CO2/m\u00b3)",
+    "default": 2.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Meat meals CO2",
+  "unit": "kg CO2/year",
+  "fields": [
+   {
+    "label": "Meat meals per week",
+    "default": 5.0
+   },
+   {
+    "label": "kg CO2 per meal",
+    "default": 3.5
+   },
+   {
+    "label": "Weeks",
+    "default": 52.0
+   }
+  ],
+  "expr": "a*b*c"
+ },
+ {
+  "name": "Trees to offset",
+  "unit": "trees for 1 year",
+  "fields": [
+   {
+    "label": "CO2 to offset (kg)",
+    "default": 5200.0
+   },
+   {
+    "label": "Absorbed per tree (kg/year)",
+    "default": 21.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Solar avoided CO2",
+  "unit": "kg CO2/year",
+  "fields": [
+   {
+    "label": "Panels",
+    "default": 10.0
+   },
+   {
+    "label": "kWh per panel/year",
+    "default": 380.0
+   },
+   {
+    "label": "Grid factor (kg/kWh)",
+    "default": 0.25
+   }
+  ],
+  "expr": "a*b*c"
+ },
+ {
+  "name": "Bike instead of car saving",
+  "unit": "kg CO2/year",
+  "fields": [
+   {
+    "label": "km cycled per week",
+    "default": 40.0
+   },
+   {
+    "label": "Car factor (kg/km)",
+    "default": 0.19
+   },
+   {
+    "label": "Weeks",
+    "default": 52.0
+   }
+  ],
+  "expr": "a*b*c"
+ },
+ {
+  "name": "Train instead of car saving",
+  "unit": "kg CO2",
+  "fields": [
+   {
+    "label": "Distance (km)",
+    "default": 600.0
+   },
+   {
+    "label": "Car factor (kg/km)",
+    "default": 0.19
+   },
+   {
+    "label": "Train factor (kg/km)",
+    "default": 0.04
+   }
+  ],
+  "expr": "a*(b-c)"
+ },
+ {
+  "name": "LED saving CO2",
+  "unit": "kg CO2/year",
+  "fields": [
+   {
+    "label": "Bulbs",
+    "default": 12.0
+   },
+   {
+    "label": "Watts saved each",
+    "default": 45.0
+   },
+   {
+    "label": "Hours on per year",
+    "default": 1460.0
+   },
+   {
+    "label": "Grid factor (kg/kWh)",
+    "default": 0.25
+   }
+  ],
+  "expr": "a*b*c/1000*d"
+ },
+ {
+  "name": "Footprint per person",
+  "unit": "kg CO2/person",
+  "fields": [
+   {
+    "label": "Household CO2 (kg/year)",
+    "default": 9800.0
+   },
+   {
+    "label": "People",
+    "default": 3.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Reduction gap",
+  "unit": "kg CO2 to cut",
+  "fields": [
+   {
+    "label": "Current (kg/year)",
+    "default": 6500.0
+   },
+   {
+    "label": "Target (kg/year)",
+    "default": 2000.0
+   }
+  ],
+  "expr": "a-b"
+ }
+]
